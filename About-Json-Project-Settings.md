@@ -6,7 +6,7 @@ There are 4 main parts that conforms your JSON file and those are:
 ## Project Parts
 This object tells the program to define the Project parts for your project, like Core, Resources, Music, Maps...
 
-### Properties
+**Properties**
 * The _**key value**_ will define the name of the project part.
 * **release**: The release tag. (like v1, 2.0, 1.0a, ...)
 * **filename**: The name of the output pk3 file
@@ -17,7 +17,7 @@ This object tells the program to define the Project parts for your project, like
 
 ## Build Settings
 The core stuff where you edit the properties of the pack-o-daemon for the project.
-### Properties
+**Properties**
 * **name**: The name of your project, and the zip name when packed up.
 * **tag**: The version tag of your project.
 * **build_dir**: The base directory where your project locates. Assuming the directory is in the same directory as Pack-o-daemon.
@@ -47,6 +47,6 @@ All the settings for the play dialog.
 * **extra_params**: The other misc parameters for the sourceport.
 
 ## Acs compilation
-**type**: The type of compilation. (acc or bcc)
-**executeable**: The path of executeable for your acs compiler.
-**extra_params**: The extra parameters to add for the compiler.
+* **type**: The type of compilation. (acc or bcc)**
+* **executeable**: The path of executeable for your acs compiler.**
+* **extra_params**: The extra parameters to add for the compiler.**
