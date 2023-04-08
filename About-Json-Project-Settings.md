@@ -16,7 +16,8 @@ This object tells the program to define the Project parts for your project, like
 * **notxt**: Allow text modification? like string replacing and add the other text stuff? `(_true_ or _false_)`
 
 ## Build Settings
-The core stuff where you edit the properties of the pack-o-daemon for the project.
+The core stuff where you edit the properties of the pack-o-daemon for the project.  
+
 **Properties**
 * **name**: The name of your project, and the zip name when packed up.
 * **tag**: The version tag of your project.
