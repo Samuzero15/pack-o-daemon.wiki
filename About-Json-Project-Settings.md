@@ -47,6 +47,6 @@ All the settings for the play dialog.
 * **extra_params**: The other misc parameters for the sourceport.
 
 ## Acs compilation
-* **type**: The type of compilation. (acc or bcc)**
-* **executeable**: The path of executeable for your acs compiler.**
-* **extra_params**: The extra parameters to add for the compiler.**
+* **type**: The type of compilation. (acc or bcc)
+* **executeable**: The path of executeable for your acs compiler.
+* **extra_params**: The extra parameters to add for the compiler.
