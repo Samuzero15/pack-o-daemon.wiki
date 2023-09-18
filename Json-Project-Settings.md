@@ -1,7 +1,7 @@
 # JSON project settings
 In your JSON file called `project.json` You can customize it for your needs in your Doom project by using a notepad or the GUI that pack-o-daemon brings you up in the settings button.
 
-There are 4 main parts that conforms your JSON file and those are:
+There are 5 main parts that conforms your JSON file and those are:
 
 ## Project Parts
 This object tells the program to define the Project parts for your project, like Core, Resources, Music, Maps...
@@ -14,6 +14,7 @@ This object tells the program to define the Project parts for your project, like
 * **sourcedir**: Source directory where the program will zip from.
 * **distdir**: Distribution directory where the program will send the zip to.
 * **notxt**: Allow text modification? like string replacing and add the other text stuff? `(_true_ or _false_)`
+* **skipped**: This part is usually skipped from buildings?
 
 ## Build Settings
 The core stuff where you edit the properties of the pack-o-daemon for the project.  
@@ -51,3 +52,7 @@ All the settings for the play dialog.
 * **type**: The type of compilation. `(acc or bcc)`
 * **executeable**: The path of executeable for your acs compiler.
 * **extra_params**: The extra parameters to add for the compiler.
+
+## Command execution
+* **name**: The name of the command.
+* **cmd**: The full command to execute.
