@@ -1,4 +1,3 @@
-# JSON project settings
 In your JSON file called `project.json` You can customize it for your needs in your Doom project by using a notepad or the GUI that pack-o-daemon brings you up in the settings button.
 
 There are 5 main parts that conforms your JSON file and those are:
