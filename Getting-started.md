@@ -95,4 +95,7 @@ So, this is the part where you start to work in your awesome project by doing th
 
 There is also the settings button to customize the experience, and the log button for the last changes made in the build or in the play project.
 
+## Need ACS?
+[You want to do ACS scripts in Pack-O-Daemon? Then, get over here.](https://github.com/Samuzero15/pack-o-daemon/wiki/Getting-started)
+
 **It's up to you on how you use this tool, Have fun!**
