@@ -13,7 +13,7 @@ This object tells the program to define the Project parts for your project, like
 * **sourcedir**: Source directory where the program will zip from.
 * **distdir**: Distribution directory where the program will send the zip to.
 * **notxt**: Allow text modification? like string replacing and add the other text stuff? `(_true_ or _false_)`
-* **skipped**: This part is usually skipped from buildings?
+* **skipped**: This part is usually skipped from pack-o-daemon builds?
 
 ## Build Settings
 The core stuff where you edit the properties of the pack-o-daemon for the project.  
