@@ -20,7 +20,7 @@ Close it and go to the next step.
 ## Step 4 : Editing your project.json file.
 Open the `project.json` file, and edit it to your hearts content.
 
-See [this page](https://github.com/Samuzero15/pack-o-daemon/wiki/About-Json-Project-Settings) for more information about the properties of the project.json file.
+See [this page](https://github.com/Samuzero15/pack-o-daemon/wiki/Json-Project-Settings) for more information about the properties of the project.json file.
 
 For the sake of simplicity, we will leave these settings to their default variables and go to the next step.
 
